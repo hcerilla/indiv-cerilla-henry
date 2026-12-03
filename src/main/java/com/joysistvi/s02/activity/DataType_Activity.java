@@ -1,4 +1,4 @@
-package com.joysistvi.s03.activity; // package
+package com.joysistvi.s02.activity; // package
 
 public class DataType_Activity { // class
 
