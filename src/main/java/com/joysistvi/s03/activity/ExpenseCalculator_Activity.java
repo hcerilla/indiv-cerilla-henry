@@ -23,7 +23,7 @@ public class ExpenseCalculator_Activity { // class
         System.out.println("----------------------------------------");
         System.out.printf("Remaining Balance : %.2f%n", dblIncome - (dblFoodAllowance + dblTransportation + dblRent + dblUtilityBill));
         System.out.println("========================================");
-        
+
     } // main method
 
 
