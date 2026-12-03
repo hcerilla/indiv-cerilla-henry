@@ -4,13 +4,14 @@ public class ExpenseCalculator_Activity { // class
 
     public static void main(String[] args) { // main method
 
+        // declaration and initialization of variables
         double dblIncome = 50000;
         double dblFoodAllowance = 15000;
         double dblTransportation = 2500;
         double dblRent = 4500;
         double dblUtilityBill = 3500;
 
-
+        // Output routine
         System.out.println("========================================");
         System.out.println("      MONTHLY EXPENSE BREAKDOWN");
         System.out.println("========================================");
