@@ -13,6 +13,7 @@ public class MultiplicationTableScanner_Activity { // class
         int intNumber = scanner.nextInt();
 
         // Loop to out the multiplication table
+        System.out.println("Multiplication Table of " + intNumber);
         for (int i = 1; i <= 10; i++) {
 
             System.out.println(intNumber + " x " + i + " = " + intNumber * i);
