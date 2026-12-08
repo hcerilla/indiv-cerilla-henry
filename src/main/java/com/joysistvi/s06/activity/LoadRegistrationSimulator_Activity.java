@@ -153,7 +153,7 @@ public class LoadRegistrationSimulator_Activity { // class
 
                         do {
                             System.out.println();
-                            strPromoSelected = "*** ALLNET  Promos ***";
+                            strPromoSelected = "*** ALLNET Promos ***";
                             System.out.println("\t*** ALLNET  Promos ***");
                             System.out.println("[1] ALLNET99");
                             System.out.println("[2] ALLNET149");
@@ -211,7 +211,7 @@ public class LoadRegistrationSimulator_Activity { // class
             } while (intChoiceSub < 1 || intChoiceSub > 2); // Subscribe DO WHILE
 
         } while(strUSSDCode != "*143#"); // outer DO WHILE
-        
+
     } // main method
 
 } // class
