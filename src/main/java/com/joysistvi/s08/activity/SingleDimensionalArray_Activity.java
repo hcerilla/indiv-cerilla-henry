@@ -44,7 +44,7 @@ public class SingleDimensionalArray_Activity { // class
 
         System.out.println();
         System.out.println("Sum: " + intSum);
-        dblAverage = intSum / 5;
+        dblAverage = intSum / intArrNumber.length;
         System.out.printf("Average: %.1f\n", dblAverage);
         System.out.println("Highest number: " + intHigh);
         System.out.println("Lowest number: " + intLow);
