@@ -9,14 +9,16 @@ public class UserAccount { // class
     private String email;
     private String password;
 
+    public UserAccount() {}
+
     // Constructor
     public UserAccount(String firstName, String middleName, String lastName, String address, String email, String password) {
         this.firstName = firstName;
         this.middleName = middleName;
         this.lastName = lastName;
         this.address = address;
-        this.email = email;
-        this.password = password;
+        setEmail(email);
+        setPassword(password);
     }
 
     // Start: GETTER ============================================================
@@ -89,9 +91,10 @@ public class UserAccount { // class
     @Override
     public String toString() {
         return "=== Account Details ===\n"
-                + "Full Name: " + firstName + " " + middleName + " " + lastName +  "\n"
+                + "Full Name: " + firstName + " " + middleName + " " + lastName + "\n"
                 + "Email: " + email + "\n"
                 + "Address: " + address + "\n";
+
     }
 
 } // class

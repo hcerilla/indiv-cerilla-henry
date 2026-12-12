@@ -8,34 +8,38 @@ public class Main { // class
 
         Scanner scanner = new Scanner(System.in);
 
-        String strFirstName = "";
-        String strMiddleName = "";
-        String strLastName = "";
-        String strAddress = "";
         String strEmail = "";
         String strPassword = "";
 
+        UserAccount input = new UserAccount();
+
         System.out.println("*** User Registration ***");
         System.out.println("Please enter the details below:\n");
+
         System.out.print("Enter first name: ");
-        strFirstName = scanner.nextLine().trim();
+        input.setFirstName(scanner.nextLine().trim());
+
         System.out.print("Enter middle name: ");
-        strMiddleName = scanner.nextLine().trim();
+        input.setMiddleName(scanner.nextLine().trim());
+
         System.out.print("Enter last name: ");
-        strLastName = scanner.nextLine().trim();
+        input.setLastName(scanner.nextLine().trim());
+
         System.out.print("Enter address: ");
-        strAddress = scanner.nextLine().trim();
+        input.setAddress(scanner.nextLine().trim());
+
         System.out.print("Enter email: ");
         strEmail = scanner.nextLine().trim();
+
         System.out.print("Enter password: ");
         strPassword = scanner.nextLine().trim();
 
-        UserAccount userAccount = new UserAccount(strFirstName,strMiddleName,strLastName,strAddress,strEmail,strPassword);
-        userAccount.setEmail(strEmail);
-        userAccount.setPassword(strPassword);
+        UserAccount userAccount = new UserAccount(input.getFirstName(), input.getMiddleName(), input.getLastName(), input.getAddress(), strEmail, strPassword);
 
         System.out.println();
         System.out.println(userAccount);
+
+        scanner.close();
 
     } // main method
 
