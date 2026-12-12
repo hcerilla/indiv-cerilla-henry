@@ -11,7 +11,7 @@ public class MathMethods_Activity { // class
         double dblRoundNum = 89.32;
         double dblCeilNum = 3.14;
         double dblFloorNum = 8.65;
-        int intRandomNum = 10;
+        int intRandomNum = 42;
         int intExpNum = 10;
 
         System.out.println("Math.abs(): " + Math.abs(intAbsNum));
@@ -22,9 +22,11 @@ public class MathMethods_Activity { // class
         System.out.println("Math.round(): " + Math.round(dblRoundNum));
         System.out.println("Math.ceil(): " + Math.ceil(dblCeilNum));
         System.out.println("Math.floor(): " + Math.floor(dblFloorNum));
-        System.out.println("Math.random(): " + Math.random() * intRandomNum);
+        System.out.println("Math.random(): " + (Math.random() * intRandomNum) + 1);
         System.out.println("Math.exp(): " + Math.exp(intExpNum));
 
+        System.out.println();
+        System.out.println("Lotto Number Generator: " + Math.round((Math.random() * intRandomNum) + 1) + " " + Math.round((Math.random() * intRandomNum) + 1) + " " + Math.round((Math.random() * intRandomNum) + 1) + " " + Math.round((Math.random() * intRandomNum) + 1) + " " + Math.round((Math.random() * intRandomNum) + 1) + " " + Math.round((Math.random() * intRandomNum) + 1));
     } // main method
 
 } // class
