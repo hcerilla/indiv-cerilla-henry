@@ -70,7 +70,7 @@ public class UserAccount { // class
             this.email = email;
         } else {
             System.out.println("Invalid email format.");
-            this.email = null;
+            //this.email = null;
         }
 
     }
@@ -81,7 +81,7 @@ public class UserAccount { // class
             this.password = password;
         } else {
             System.out.println("Password must be longer than 8 characters.");
-            this.password = null;
+            //this.password = null;
         }
     }
     // End: SETTER ==========================================================
